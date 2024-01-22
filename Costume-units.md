@@ -16,14 +16,15 @@ Insert the name of your new unit into `GetListOfCombinedUnits()`:
 
 ![image](https://github.com/MadsKirkFoged/EngineeringUnits/assets/59911929/b8735e73-3fdc-431f-88f5-cf5dd9205f9b)
 
-Your new unit has been added to EngineeringUnits-> CombinedUnits -> 'NameOfYourUnit'
+Run the CodeGen Project.
+Your new unit has been added to the folder EngineeringUnits-> CombinedUnits -> 'NameOfYourUnit'
 
 ![image](https://github.com/MadsKirkFoged/EngineeringUnits/assets/59911929/cebb0d08-301a-4357-8f72-bd5eadd422d0)
 
 In the newly created folder open the file named `YourUnitEnum.cs`
 
-Now it is time to add the quantities of your unit.
-Here I would get inspiration from other units already added.
+Add the quantities of your unit.
+Here you can get inspiration from other units already added.
 
 example the `EnergyCostUnit`:
 
@@ -45,4 +46,40 @@ example the `EnergyCostUnit`:
     }
 
 It can be created by combining `EnergyUnit` and `CostUnit`
-Now you have to work out how to combine other units into your new unit
+Now you have to work out how to combine other units into your new unit.
+
+If you would like the unit to be a part of the official EngineeringUnits nuget package, you can create a pull request.
+If you just want to have your unit as part of your own project, you can copy the newly created folder into your own project.
+
+
+
+##  Adding more quantity to a unit in your own project
+
+Exemple: 
+looking to extent LengthCost.
+
+Locate the folder `EngineeringUnits-> CombinedUnits -> LengthCost` and open `LengthCostEnum.cs`
+
+![image](https://github.com/MadsKirkFoged/EngineeringUnits/assets/59911929/19808cfa-e573-474e-8578-cd7df954aaf5)
+
+Look at the structure of the available constructors.
+In this case:
+
+![image](https://github.com/MadsKirkFoged/EngineeringUnits/assets/59911929/7155a13b-1d40-46b2-84c5-6acb4b2070fb)
+
+In your own project create a static class with a static property:
+
+![image](https://github.com/MadsKirkFoged/EngineeringUnits/assets/59911929/5ea98119-38db-4fd8-95d2-762537e315e6)
+
+Call your new unit like this:
+
+![image](https://github.com/MadsKirkFoged/EngineeringUnits/assets/59911929/567f27f6-5606-45bd-a364-316969475a8f)
+
+
+
+
+  
+
+ 
+
+
